@@ -15,13 +15,13 @@ jobs:
 
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v6
+        uses: actions/checkout@v7
 
       - name: Create profile directory
         run: mkdir -p profile
 
       - name: Generate streak stats
-        uses: zients/github-readme-streak-stats@v2
+        uses: DenverCoder1/github-readme-streak-stats@v1
         with:
           options: >-
             user=alisto05&theme=dark&hide_border=true&background=0D1117&ring=9D50BB&fire=4A00E0&currStreakLabel=9D50BB&currStreakNum=9D50BB&sideNums=9D50BB&sideLabels=C9D1D9&stroke=30363D
